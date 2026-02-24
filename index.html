@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Formulario web</title>
+</head>
+
+<body>
+    <main class="contenedor">
+
+        <h1>Formulario de inscripción</h1>
+
+        <form id="miFormulario" novalidate>
+
+
+            <label for="nombre">Nombre completo:</label>
+            <input type="text" id="nombre" required minlength="3">
+            <small class="error" id="errorNombre"></small>
+
+
+            <label for="email">Correo electrónico:</label>
+            <input type="email" id="email" required>
+            <small class="error" id="errorEmail"></small>
+
+
+            <label for="edad">Edad:</label>
+            <input type="number" id="edad" required>
+            <small class="error" id="errorEdad"></small>
+
+
+            <label for="fecha">Fecha del evento:</label>
+            <input type="date" id="fecha" required>
+            <small class="error" id="errorFecha"></small>
+
+
+            <label for="entrada">Tipo de entrada:</label>
+            <select id="entrada" required>
+                <option value="">Selecciona una opción</option>
+                <option value="general">General</option>
+                <option value="vip">VIP</option>
+            </select>
+            <small class="error" id="errorEntrada"></small>
+
+
+            <label for="comentarios">Comentarios:</label>
+            <textarea id="comentarios" maxlength="200"></textarea>
+
+            <button type="submit">Enviar</button>
+
+            <p id="mensajeExito"></p>
+
+        </form>
+    </main>
+    <script src="script.js"></script>
+</body>
+
+</html>
